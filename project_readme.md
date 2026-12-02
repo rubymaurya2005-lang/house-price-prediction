@@ -73,7 +73,11 @@ python -m streamlit run app.py
 *(On Windows, you can also double-click `run_app.bat`.)*
 
 The app will open automatically in your browser at `http://localhost:8501`.
+# 🏠 House Price Prediction System
 
+[https://house-price-prediction-qytq6wxcuih8kqkguuzhhj.streamlit.app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)
+
+🔗 **Live Demo:**(https://house-price-prediction-qytq6wxcuih8kqkguuzhhj.streamlit.app)
 ---
 
 ## ☁️ Deployment (Streamlit Community Cloud)
