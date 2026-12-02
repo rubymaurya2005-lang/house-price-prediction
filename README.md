@@ -1,5 +1,7 @@
 🏠 House Price Prediction SystemAn end-to-end Machine Learning web application that predicts residential property prices in King County, USA (kc_house_data.csv), built with XGBoost, Scikit-Learn, and Streamlit.
+
 Author: Ruby Maurya
+
 📋 Project OverviewAccurately estimating real estate prices helps buyers, sellers, and real estate professionals make data-driven decisions without relying solely on manual appraisals. This project implements a complete data science pipeline:
 Data Cleaning & Imputation: Handling missing values (sqft_above) using median imputation.
 Feature Engineering:Extracted temporal components (Year, Month, Day) from property sale dates.Created a binary renovated indicator from yr_renovated.Applied K-Means Spatial Clustering (n_clusters=3) on geographic coordinates (lat, long) to group properties into location zones (lat_long_cluster).
@@ -7,6 +9,7 @@ Model Training & Evaluation: Evaluated multiple regression algorithms (Linear Re
 Interactive Web Application: Built a responsive Streamlit frontend with real-time price estimation, price-per-square-foot calculation, and an interactive neighborhood map preview.
 
 📁 Project Structurehouse-price-prediction/
+
 ├── kc_house_data.csv          # King County housing dataset (21,613 records)
 ├── house price prediction.py  # Model training, preprocessing & artifact export script
 ├── app.py                     # Streamlit web application frontend
@@ -16,6 +19,8 @@ Interactive Web Application: Built a responsive Streamlit frontend with real-tim
 ├── kmeans_cluster.joblib      # Trained K-Means spatial clustering model
 ├── feature_columns.joblib     # Exact ordered list of model input features
 └── README.md                  # Project documentation
+
+
 
 🛠️ Tech StackLanguage: Python 3.11+
 Data Manipulation: Pandas, NumPy
