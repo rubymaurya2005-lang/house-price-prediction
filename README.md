@@ -11,13 +11,21 @@ Interactive Web Application: Built a responsive Streamlit frontend with real-tim
 📁 Project Structurehouse-price-prediction/
 
 ├── kc_house_data.csv          # King County housing dataset (21,613 records)
+
 ├── house price prediction.py  # Model training, preprocessing & artifact export script
+
 ├── app.py                     # Streamlit web application frontend
+
 ├── requirements.txt           # Python dependencies for local & cloud deployment
+
 ├── run_app.bat                # One-click Windows launcher script
+
 ├── house_price_model.joblib   # Trained Scikit-Learn + XGBoost pipeline
+
 ├── kmeans_cluster.joblib      # Trained K-Means spatial clustering model
+
 ├── feature_columns.joblib     # Exact ordered list of model input features
+
 └── README.md                  # Project documentation
 
 
