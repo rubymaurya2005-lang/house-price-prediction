@@ -1,4 +1,10 @@
-🏠 House Price Prediction SystemAn end-to-end Machine Learning web application that predicts residential property prices in King County, USA (kc_house_data.csv), built with XGBoost, Scikit-Learn, and Streamlit.Author: Ruby Maurya📋 Project OverviewAccurately estimating real estate prices helps buyers, sellers, and real estate professionals make data-driven decisions without relying solely on manual appraisals. This project implements a complete data science pipeline:Data Cleaning & Imputation: Handling missing values (sqft_above) using median imputation.Feature Engineering:Extracted temporal components (Year, Month, Day) from property sale dates.Created a binary renovated indicator from yr_renovated.Applied K-Means Spatial Clustering (n_clusters=3) on geographic coordinates (lat, long) to group properties into location zones (lat_long_cluster).Model Training & Evaluation: Evaluated multiple regression algorithms (Linear Regression, Decision Tree, Random Forest, SVR, KNN, Gradient Boosting, and XGBoost) using cross-validation and hyperparameter tuning. XGBoost Regressor achieved the strongest performance ($R^2 \approx 0.875$).Interactive Web Application: Built a responsive Streamlit frontend with real-time price estimation, price-per-square-foot calculation, and an interactive neighborhood map preview.
+🏠 House Price Prediction SystemAn end-to-end Machine Learning web application that predicts residential property prices in King County, USA (kc_house_data.csv), built with XGBoost, Scikit-Learn, and Streamlit.
+Author: Ruby Maurya
+📋 Project OverviewAccurately estimating real estate prices helps buyers, sellers, and real estate professionals make data-driven decisions without relying solely on manual appraisals. This project implements a complete data science pipeline:
+Data Cleaning & Imputation: Handling missing values (sqft_above) using median imputation.
+Feature Engineering:Extracted temporal components (Year, Month, Day) from property sale dates.Created a binary renovated indicator from yr_renovated.Applied K-Means Spatial Clustering (n_clusters=3) on geographic coordinates (lat, long) to group properties into location zones (lat_long_cluster).
+Model Training & Evaluation: Evaluated multiple regression algorithms (Linear Regression, Decision Tree, Random Forest, SVR, KNN, Gradient Boosting, and XGBoost) using cross-validation and hyperparameter tuning. XGBoost Regressor achieved the strongest performance ($R^2 \approx 0.875$).
+Interactive Web Application: Built a responsive Streamlit frontend with real-time price estimation, price-per-square-foot calculation, and an interactive neighborhood map preview.
 
 📁 Project Structurehouse-price-prediction/
 ├── kc_house_data.csv          # King County housing dataset (21,613 records)
@@ -15,7 +21,9 @@
 Data Manipulation: Pandas, NumPy
 Machine Learning: Scikit-Learn, XGBoostModel 
 Serialization: JoblibWeb Framework 
-Visualization: Streamlit🚀 Getting Started (Local Setup)
+Visualization: Streamlit
+
+🚀 Getting Started (Local Setup)
 1. Clone or Download the Repositorygit clone https://github.com/<your-username>/house-price-prediction.git
 cd house-price-prediction
 2. Install Dependenciespip install -r requirements.txt
